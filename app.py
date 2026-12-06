@@ -1,6 +1,6 @@
 
 import streamlit as st
-from src.predict import load_model, predict
+from predict import load_model, predict
 
 st.set_page_config(
     page_title="Fake News Detector",
