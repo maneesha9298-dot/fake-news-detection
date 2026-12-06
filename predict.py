@@ -7,7 +7,7 @@ Usage (from project root):
 import sys
 import joblib
 import numpy as np
-from . import config
+import config
 from .preprocess import clean_text
 
 
