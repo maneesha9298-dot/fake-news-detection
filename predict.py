@@ -8,7 +8,7 @@ import sys
 import joblib
 import numpy as np
 import config
-from .preprocess import clean_text
+from preprocess import clean_text
 
 
 NO_MODEL_MESSAGE = (
