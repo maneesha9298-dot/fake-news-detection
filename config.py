@@ -1,9 +1,11 @@
 """Central configuration for the Fake News Detection project."""
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
-MODEL_DIR = ROOT / "models"
+MODEL_DIR = ROOT
 OUTPUT_DIR = ROOT / "outputs"
 
 # Default dataset. Replace with your own CSV (see data/README.md).
